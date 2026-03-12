@@ -1,0 +1,8 @@
+# Один username канала на строку (без @ и без t.me/).
+# Укажите реальные публичные каналы. Найти: в Telegram поиск «арбитраж трафика» или «traffic arbitrage» —
+# откройте канал и скопируйте username из ссылки (например t.me/username → username).
+cpa_lenta
+thepartnerkin
+cparip
+trafficcardinal
+thepartnerkin
